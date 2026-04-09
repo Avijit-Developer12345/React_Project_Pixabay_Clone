@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+body{
+  background-color: black;
+  color: white;
+}
+
+body::-webkit-scrollbar{
+  display: none;
+} 
+
+.flex {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 300px)); /* fixed width */
+  justify-content: center;
+  gap: 30px;
+}
+
+.item {
+  width: 300px;
+  height: 250px; /* ✅ fixed height */
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ✅ makes all images same size */
+  border-radius: 10px;
+  border: 2px solid yellowgreen;
+  transition: transform 0.5s ease;
+}
+
+.item img:hover{
+  transform: scale(1.1);
+  border-color: cyan;
+}
